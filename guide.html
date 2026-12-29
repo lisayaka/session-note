@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session Note · 第一本会话笔记</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6f1;color:#193932;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1070px;margin:auto;padding:40px 32px 54px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px;border-bottom:1px solid #c5d1c8;padding-bottom:19px}
+.brand{font-size:21px;font-weight:680;display:flex;align-items:center;gap:10px;letter-spacing:-.5px}
+.mark{width:30px;height:32px;display:block;border-radius:4px 9px 9px 4px;background:linear-gradient(90deg,#174f43 22%,#98c9b1 23% 28%,#174f43 29%);position:relative}
+.mark:after{content:"";position:absolute;right:6px;top:9px;width:11px;height:2px;background:white;box-shadow:0 5px white}
+small,header a,footer{font-size:14px;color:#4a655d}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.03em;line-height:1.25}
+p.lead{margin:12px 0 23px;color:#46655c;font-size:17px}
+input{position:absolute;opacity:0}
+label{display:inline-block;cursor:pointer;background:#e6eae2;border-radius:8px;padding:8px 18px;font-weight:600;margin-right:5px}
+input:checked+label{background:#145b4b;color:white}
+input:focus-visible+label,a:focus-visible{outline:3px solid #bf7624;outline-offset:4px}
+.example{display:none;grid-template-columns:1fr 1fr;gap:42px;margin:25px 0 32px}
+#english:checked~.english,#travel:checked~.travel{display:grid}
+.steps{padding:12px 0;display:flex;flex-direction:column;gap:20px}
+.step{position:relative;padding-left:43px}
+.step b{position:absolute;left:0;top:0;font:600 14px/28px ui-monospace,monospace;background:#dde9db;width:29px;height:29px;text-align:center;border-radius:50%;color:#175543}
+h3{font-size:17px;line-height:28px;margin-bottom:4px}
+.step p{color:#37574d}
+blockquote{border-left:3px solid #89ac99;padding-left:14px;margin:9px 0 0;color:#385b51}
+.sheet{background:#fffefb;border-radius:4px 16px 16px 4px;border:1px solid #deded6;border-left:6px solid #2a7961;box-shadow:0 9px 25px #19443709;padding:27px 32px;align-self:start}
+.sheet .file{font:13px/1.5 ui-monospace,monospace;color:#55736a;padding-bottom:16px;border-bottom:1px solid #e3e7df;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sheet h2{margin:17px 0 0;font-size:25px}
+.sheet h3{margin:19px 0 5px;color:#146350;font-size:15px}
+.sheet mark{background:#f9e9ae;color:inherit}
+.sheet small{display:block;margin-bottom:4px;font-size:13px}
+.zone{background:#e1ebe2;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:36px;border-radius:15px;padding:26px 31px}
+.panel{width:263px;border-radius:18px;border:1px solid #bcd1c8;background:#ffffffde;box-shadow:0 9px 20px #164b3d1c;padding:13px 16px;font-size:14px}
+.panel div{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.panel div+div{margin-top:8px}
+.panel p{margin:8px 0;padding:9px;background:#eff3ef;border-radius:8px}
+.for-travel{display:none}
+#travel:checked~.zone .for-english{display:none}
+#travel:checked~.zone .for-travel{display:inline}
+.panel i{color:#147955;font:normal 22px/1 sans-serif}
+.panel em{background:#f1f4f0;border:1px solid #cfdad1;border-radius:6px;padding:1px 10px;font-style:normal}
+.dot{display:inline-block;margin-right:5px;width:8px;height:8px;background:#22805f;border-radius:50%}
+.zone h2{font-size:20px;margin-bottom:5px}
+footer{margin-top:25px;display:grid;gap:10px}
+a{color:#145d4d;text-underline-offset:4px}
+@media(max-width:750px){main{padding:22px 20px}.example,.zone{grid-template-columns:1fr;gap:17px}.zone,.sheet{padding:21px}.panel{width:min(263px,100%);margin:auto}.step{padding-left:38px}.brand{font-size:18px}header{margin-bottom:24px}label{padding:7px 14px}}
+@media print{main{padding:0}.example{display:grid;break-inside:avoid}.zone{break-inside:avoid}label,input{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand"><span class="mark"></span>Session Note</span><a href="README.md">完整说明 ↗</a></header>
+<h1>把一段好回答，留到下次用。</h1>
+<p class="lead">说“开启会话笔记”，在聊天旁边看和编辑笔记。想留住一句话，直接说“记下这段”。</p>
+<input id="english" type="radio" name="topic" checked><label for="english">练英语口语</label>
+<input id="travel" type="radio" name="topic"><label for="travel">做旅行攻略</label>
+<section class="example english" aria-label="英语口语示例">
+<div class="steps">
+<div class="step"><b>1</b><h3>开一本笔记</h3><p>“开启会话笔记，主题是英语口语。朋友问我到哪了，英语怎么回？”</p></div>
+<div class="step"><b>2</b><h3>留下原话</h3><p>“把这两句原样记下来，保留换行。”</p><blockquote>I’m on my way.<br>Almost there!</blockquote></div>
+<div class="step"><b>3</b><h3>把区别放到最前面</h3><p>“总结这两句话分别什么时候用，再加一条明天复习的待办。”</p></div>
+<div class="step"><b>4</b><h3>留到下次</h3><p>今天说“停止记录”。下次说“接着上次的英语笔记聊，出道情景题考考我”。</p></div>
+</div>
+<article class="sheet"><div class="file"><span>英语口语.md</span><span>笔记示意</span></div>
+<h2>英语口语</h2>
+<h3>核心结论</h3><p>已经出发用 <mark>on my way</mark>，只差几步就到了，可以直接回 <mark>Almost there!</mark></p>
+<h3>待办与后续问题</h3><p>☐ 明天复习两句话，试着不看提示回答。</p>
+<h3>原始摘录</h3><small>10:32:00 · chat</small><p>I’m on my way.<br>Almost there!</p></article>
+</section>
+<section class="example travel" aria-label="旅行攻略示例">
+<div class="steps">
+<div class="step"><b>1</b><h3>为新主题另开一本</h3><p>“新建一本周末旅行笔记。周六想去博物馆和河边，帮我排个轻松些的顺序。”</p></div>
+<div class="step"><b>2</b><h3>只留下喜欢的安排</h3><p>“把这段原样记下。”</p><blockquote>上午看展，午饭后沿河散步。<br>如果下雨，就去附近的书店。</blockquote></div>
+<div class="step"><b>3</b><h3>整理决定和待办</h3><p>“把晴天、雨天的选择写到结论里，查预约和天气列为待办。”</p></div>
+<div class="step"><b>4</b><h3>接着把行程排完</h3><p>“停止记录。” 再回来时说“切换到周末旅行，继续记录。先看看上次还有什么没确认”。</p></div>
+</div>
+<article class="sheet"><div class="file"><span>周末旅行.md</span><span>笔记示意</span></div>
+<h2>周末旅行</h2>
+<h3>核心结论</h3><p>周六上午看展。下午晴天去<mark>河边</mark>，下雨改去<mark>书店</mark>。</p>
+<h3>待办与后续问题</h3><p>☐ 确认博物馆的预约和开放时间。<br>☐ 出发前看天气。</p>
+<h3>原始摘录</h3><small>14:16:20 · chat</small><p>上午看展，午饭后沿河散步。<br>如果下雨，就去附近的书店。</p></article>
+</section>
+<aside class="zone">
+<div class="panel" aria-label="悬浮窗示意"><div><strong class="for-english">英语口语</strong><strong class="for-travel">周末旅行</strong><i>↗　⋯</i></div><p><span class="for-english">I’m on my way.<br>Almost there!</span><span class="for-travel">上午看展，午饭后沿河散步。<br>如果下雨，就去附近的书店。</span></p><div><span><span class="dot"></span>记录中 · 拖入文字</span><em>粘贴</em></div></div>
+<div><h2>在 Mac 上拖入文字，松手就能核对</h2><p>安装伴侣后说“开启会话笔记，带上悬浮窗”。看准笔记名，把选中的文字拖进去。小窗会显示刚保存的原文。拖不动就复制，点「粘贴」。说“停止记录”即可暂停捕获。</p></div>
+</aside>
+<footer>
+<p><strong>没看到右侧笔记？</strong> 分屏取决于当前应用。Mac 可以说“用系统文本编辑打开当前笔记”。笔记默认在“文稿 → SessionNotes”。纯聊天时说“导出完整笔记”，保存一份，下次发回来。</p>
+<p><strong>手动编辑时，先保存再摘录。</strong> 悬浮窗只写本地笔记。编辑器若提示文件已变化，请先另存草稿，重新打开笔记合并。这个示意页只供阅读，不会保存内容。</p>
+</footer>
+</main>
+</body></html>

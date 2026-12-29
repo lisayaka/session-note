@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Note 会话笔记"
+  short_description: "在对话旁打开笔记，随手摘录原文，整理结论和待办，下次接着聊。"
+  default_prompt: "用 $session-note 开启会话笔记，在聊天旁边显示。"

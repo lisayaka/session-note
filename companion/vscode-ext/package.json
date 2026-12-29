@@ -1,0 +1,24 @@
+{
+  "name": "session-note",
+  "displayName": "Session Note 会话笔记",
+  "description": "手动将当前编辑器的选中文字摘录到正在记录的本地笔记。",
+  "publisher": "session-note",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.74.0" },
+  "extensionKind": ["ui"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "session-note.append", "title": "会话笔记：摘录选中文本" }
+    ],
+    "keybindings": [
+      {
+        "command": "session-note.append",
+        "key": "ctrl+alt+shift+n",
+        "mac": "cmd+alt+shift+n",
+        "when": "editorTextFocus && editorHasSelection"
+      }
+    ]
+  }
+}

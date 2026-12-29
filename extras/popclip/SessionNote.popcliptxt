@@ -1,0 +1,8 @@
+#popclip
+# name: Session Note
+# title: 记下
+# interpreter: /bin/zsh
+# stdin: text
+# after: show-status
+# shellScriptRationale: 将用户选中的原文交给已经安装在本机的会话笔记脚本，沿用当前绑定和写入保护。
+exec python3 -I -X utf8 "$HOME/.codex/skills/session-note/scripts/session_note.py" append --source popclip --stdin --json
